@@ -21,7 +21,7 @@ In July 2024, I wrote a post about [ensuring data quality for GA4 at scale](http
 
 A few lengthy dataLayer implementation projects throughout 2026 made the need for this urgent. I found myself checking developers' work, spotting simple bugs, reporting them, and spending a significant amount of time on it. So I developed the first prototypes of what are now DaidaGuard's components, started using them myself and eventually decided to wire them up into one product suite.
 
-Today, I'm launching [DaidaGuard](https://daidalytics.com), so that you don't have to build any of this yourself. It checks your dataLayer events in the visitor's browser against rules you define, and shows you which field broke, since when and on which pages. It's free for up to 10 million checked events a month.
+Today, we're launching [DaidaGuard](https://daidalytics.com), so that you don't have to build any of this yourself. It checks your dataLayer events in the visitor's browser against rules you define, and shows you which field broke, since when and on which pages. It's free for up to 10 million checked events a month - which should be plenty for the average website out there!
 
 Below, I'll go through the problem it solves, how it works, what it changes for the teams involved and what it won't catch.
 
