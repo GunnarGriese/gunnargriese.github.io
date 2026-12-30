@@ -85,6 +85,8 @@ _Developer preview settings for a workspace_
 
 Once the rules are published, DaidaGuard checks the events of your real visitors. The original push always runs first, and the script (about 10 KB, loaded asynchronously) never blocks or changes an event.
 
+The check itself runs in the visitor's browser, not on a server of ours. Every event is validated client-side against the published rules, so everything that passes stays on the page and never reaches us. That's a deliberate choice, and a more privacy-friendly one than routing every payload through a third-party checkpoint for validation. Only the events that fail are sent to DaidaGuard's infrastructure, and before they leave the browser we redact a set of fields by default (email addresses and credit card numbers); you can also name your own key-value pairs that should always be redacted, so anything else sensitive in your dataLayer never travels either.
+
 Our demo shop shows what this looks like. The shop moved to new product IDs, `NW-` plus five digits, and published a rule for them. Some product pages kept sending the old `SKU-` format, and the share of valid `view_item` events dropped from 100% to about 80%.
 
 ![Health over time chart for view_item, dropping from 100% to about 80% when version 3 was published](/assets/images/daidaguard-launch/health-over-time.png)
