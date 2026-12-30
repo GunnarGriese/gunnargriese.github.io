@@ -3,7 +3,7 @@ layout: post
 title: Introducing DaidaGuard - A Data Contract for Your dataLayer
 description: DaidaGuard checks your dataLayer events against rules you define, in the browser, in CI and in production. Why we built it, how it works and how a data contract changes the way teams work together.
 author: gunnar
-date: 2027-01-11 09:00:00 +0100
+date: 2026-12-30 09:00:00 +0100
 categories: [GA4, GTM]
 tags: [ga4, gtm, ai]
 image: /assets/images/blog/introducing-daidaguard.jpg
@@ -12,11 +12,10 @@ toc: true
 lang: en
 excerpt: "Tracking errors are usually found at the very end, when somebody looks at a report. DaidaGuard moves that check to where the data is created."
 ---
+Tracking errors are usually found at the very end, when somebody looks at a report and wonders about a number. DaidaGuard moves that check to where the data is created. It does so by putting one thing at the center of your tracking: a data contract.
 
 ![Tracking pipeline from development to reports: without a contract, errors are found in reports, with a data contract they are checked in development, CI and on the live website](/assets/images/daidaguard-launch/shift-left.png)
 _Shift left: moving the check from the report to where the data is created_
-
-Tracking errors are usually found at the very end, when somebody looks at a report and wonders about a number. DaidaGuard moves that check to where the data is created. It does so by putting one thing at the center of your tracking: a data contract.
 
 In July 2024, I wrote a post about [ensuring data quality for GA4 at scale](https://gunnargriese.com/posts/ga4-data-quality-at-scale/). Part of it described how to validate a website's dataLayer against JSON Schemas: a custom HTML tag that picks up the events, a validation service on Cloud Run, the results in BigQuery and a dashboard on top. The catch is that you have to build every piece of that yourself (and then keep it running).
 
